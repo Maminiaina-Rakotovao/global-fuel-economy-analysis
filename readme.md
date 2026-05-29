@@ -108,7 +108,7 @@ Next, these data points were translated onto global choropleth maps to study geo
 | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | ![Global Fuel GDP Per Capita](<./images/Global%20Fuel%20GDP%20Per%20Capita%20(USD%20).png>) | ![Global Fuel Consumption Level](./images/Global%20Fuel%20Consumption%20Level.png) |
 
-- **The Population Illusion:** Look at regions like **India, China, Brazil, and Russia**. On the wealth map (`Global Fuel GDP Per Capita (USD ).png`), they are pale white/pink, meaning their average citizen's income is relatively low. But on the oil use map (`Global Fuel Consumption Level.png`), they are painted bright **Blue (High Consumption)** right alongside the wealthiest nations.
+- **The Population Illusion:** Look at regions like **India, China, Brazil, and Russia**. On the wealth map (`Global Fuel GDP Per Capita (USD )`), they are pale white/pink, meaning their average citizen's income is relatively low. But on the oil use map (`Global Fuel Consumption Level`), they are painted bright **Blue (High Consumption)** right alongside the wealthiest nations.
 - **The Behind-the-Scenes Reason:** This happens because the consumption map tracks _Total National Volumetric Use_, not per-person use. Highly populated, developing nations require massive amounts of total fuel to power their factories and transport systems, pushing them into the "High" bucket, even though their individual citizens have much lower purchasing power.
 - **The Only True Exception:** **Sub-Saharan Africa** remains consistently low on both maps (pale on the wealth map, green/orange on the consumption map), showing the early stages of industrial infrastructure development.
 
@@ -124,9 +124,9 @@ Finally, countries were grouped into three buckets based on their oil use (Low, 
 | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | ![Fuel Price by Consumption Level](./images/Fuel%20Price%20by%20Consumption%20Level.png) | ![Fuel Price by Consumption Level Fixed](./images/Fuel%20Price%20by%20Consumption%20Level%20Fixed.png) |
 
-- **The Glitch:** The first chart (`Fuel Price by Consumption Level.png`) incorrectly implies that a single liter of gas costs an impossible **$100+** in low-consumption countries.
+- **The Glitch:** The first chart (`Fuel Price by Consumption Level`) incorrectly implies that a single liter of gas costs an impossible **$100+** in low-consumption countries.
 - **The Reason:** The plotting software defaulted to a cumulative `SUM` instead of an `AVERAGE`. Because there are far more small, low-consumption nations in the dataset than industrial giants, adding all their individual unit prices together created a misleadingly massive bar.
-- **The Fix:** By rewriting the code to use `mean`, the updated chart (`Fuel Price by Consumption Level Fixed.png`) calculates the true average unit cost, bringing the Y-axis back to reality.
+- **The Fix:** By rewriting the code to use `mean`, the updated chart (`Fuel Price by Consumption Level Fixed`) calculates the true average unit cost, bringing the Y-axis back to reality.
 
 > ### 🧠 The Real Business Insight
 >
